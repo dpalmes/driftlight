@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da3bbbc555a3947e6aa1269849f3ad66, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Driftlight.GameConfig
+  moveSpeed: 9
+  acceleration: 55
+  dashSpeed: 28
+  dashDuration: 0.16
+  dashCooldown: 0.85
+  maxLight: 100
+  startLight: 85
+  drainPerSecond: 3.5
+  emberLight: 13
+  shadeHitDrain: 24
+  dashKillLight: 3
+  hitGrace: 0.8
+  minLightRadius: 3
+  maxLightRadius: 12
+  arenaRadius: 22
+  maxEmbers: 7
+  emberSpawnInterval: 1.3
+  shadePoolSize: 90
+  shadeBaseSpeed: 3.8
+  shadeSpeedPerMinute: 2.2
+  shadeRadius: 0.6
+  separationRadius: 1.5
